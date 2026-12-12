@@ -1,0 +1,70 @@
+{
+  "info": {
+    "_postman_id": "3cbf83c4-ad83-4fd1-8f2f-d6b3b01345fb",
+    "name": "Matriculas",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "60202961",
+    "_collection_link": "https://go.postman.co/collection/60202961-3cbf83c4-ad83-4fd1-8f2f-d6b3b01345fb?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "MATRICULAS",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"cedula\": \"0912345678\",\r\n  \"estudiante\": \"Ana Sofía Zambrano\",\r\n  \"carrera\": \"Ingeniería en Software\",\r\n  \"periodoAcademico\": \"2026-1\",\r\n  \"semestre\": 5,\r\n  \"creditosInscritos\": 24,\r\n  \"valorArancel\": 150.00,\r\n  \"fechaRegistro\": \"2026-04-10\",\r\n  \"estado\": true\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/matriculas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "matriculas"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/api/matriculas/4",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"estado\": false\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/matriculas/4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "matriculas",
+            "4"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
